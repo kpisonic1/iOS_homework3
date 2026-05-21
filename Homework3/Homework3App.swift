@@ -9,9 +9,11 @@ import SwiftUI
 
 @main
 struct Homework3App: App {
+    @State private var authService = AuthService()
     var body: some Scene {
         WindowGroup {
             ContentView()
+                .environment(authService)
         }
     }
 }
